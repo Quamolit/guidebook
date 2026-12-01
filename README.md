@@ -1,5 +1,9 @@
 ## Quamolit Calcit Guide Book
 
+### Calcit 0.53.0 使用者影响
+
+请使用配对的 Calcit 和 `@calcit/procs` 0.53.0，重新安装依赖并构建。文档导航、两个站点入口和热更新 HUD 保持；依赖升级可能带来界面样式差异。本轮未重新验证浏览器导航，历史文档中的旧 API 仍需单独审阅。
+
 ```bash
 cargo install mdbook
 cargo install mdbook-linkcheck
