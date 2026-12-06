@@ -1,8 +1,8 @@
 ## Quamolit Calcit Guide Book
 
-### Calcit 0.60.1 使用者影响
+### Calcit 0.61.0 使用者影响
 
-请使用配对的 Calcit 和 `@calcit/procs` 0.60.1，重新安装依赖并构建。文档导航、两个站点入口和热更新 HUD 保持；依赖版本不变。
+请使用配对的 Calcit 和 `@calcit/procs` 0.61.0，重新安装依赖并构建。文档导航、两个站点入口和热更新 HUD 保持；依赖版本不变。
 
 ### Calcit 0.53.0 使用者影响
 
