@@ -44,7 +44,7 @@
         'main! $ %{} 'CodeEntry (:doc |)
           :code $ quote $ defn main! () (register-languages!)
             println "|Running mode:" $ if config/dev? |dev |release
-            if config/dev? $ load-console-formatter!
+            if config/dev? $ calcit.js/load-console-formatter!
             render-app!
             add-watch! *reel :changes $ fn (reel prev)
               hint-fn $ Fn (typed/State docs-workflow.schema/Op docs-workflow.schema/Store) (typed/State docs-workflow.schema/Op docs-workflow.schema/Store) (-> Unit)

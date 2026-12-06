@@ -1,6 +1,6 @@
 {}
   :version |0.0.1
-  :calcit-version |0.60.1
+  :calcit-version |0.61.0
   :dependencies $ {} (|Respo/alerts.calcit |0.14.17)
     |Respo/reel.calcit |0.11.16
     |Respo/respo-markdown.calcit |0.9.14
